@@ -54,6 +54,7 @@ sections:
     text: |
       | Date | Update |
       | :--- | :--- |
+      | **Dec 2026** | **[LT-OPD](/publications/lt-opd/)** was accepted to **ICLR 2027**. |
       | **Nov 2026** | **[CountDrawBench](/publications/countdrawbench/)**, *Counting Symbols on Technical Drawings*, was released on arXiv. |
       | **Sep 2026** | **[LT-OPD](/publications/lt-opd/)**, *Fewer Tokens, More Self-Teaching*, was released on arXiv. |
       | **Sep 2026** | **[ECHO](/publications/echo/)** was accepted to **NeurIPS 2026**. |
