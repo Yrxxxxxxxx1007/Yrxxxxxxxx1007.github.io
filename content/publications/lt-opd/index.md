@@ -17,10 +17,10 @@ author_notes:
 date: '2026-09-26'
 publishDate: '2026-09-26'
 publication_types:
-- article
+- paper-conference
 publication:
-  name: arXiv
-  short_name: arXiv 2026
+  name: International Conference on Learning Representations
+  short_name: ICLR27
 summary: Recovering multimodal capabilities under extreme visual-token reduction through on-policy self-distillation and a progressive token-budget curriculum.
 featured: true
 tags:
@@ -39,11 +39,10 @@ links:
 image:
   alt_text: LT-OPD framework with a low-token student, a frozen full-token teacher, and a token-budget curriculum
   preview_only: true
-venue_label: arXiv 2026
-status_label: Preprint
+venue_label: ICLR27
 paper_id: lt-opd
-weight: 4
-publication_date: '2026/09/26'
+weight: 5
+publication_date: '2027'
 arxiv_id: '2609.32353'
 ---
 
@@ -53,6 +52,6 @@ Recovering multimodal capabilities under extreme visual-token reduction through 
 
 ![LT-OPD framework with a low-token student, a frozen full-token teacher, and a token-budget curriculum](featured.png)
 
-**arXiv 2026 · Preprint.**
+**ICLR27**
 
 [Read the paper](https://arxiv.org/abs/2609.32353) · [Download PDF](https://arxiv.org/pdf/2609.32353) · [Code](https://github.com/Yrxxxxxxxx1007/LT-OPD)
