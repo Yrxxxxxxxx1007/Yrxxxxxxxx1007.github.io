@@ -10,7 +10,7 @@ main:
       - name: Tiange Xu
       - name: Weisheng Dong
       - name: Yulun Zhang
-    venue: ICLR27
+    venue: ICLR 2027
     conference: International Conference on Learning Representations
     year: 2027
     summary: Recovering multimodal capabilities under extreme visual-token reduction through on-policy self-distillation and a progressive token-budget curriculum.
