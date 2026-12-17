@@ -40,6 +40,7 @@ image:
   alt_text: LT-OPD framework with a low-token student, a frozen full-token teacher, and a token-budget curriculum
   preview_only: true
 venue_label: ICLR 2027
+status_label: Accepted
 paper_id: lt-opd
 weight: 5
 publication_date: '2027'
@@ -52,6 +53,6 @@ Recovering multimodal capabilities under extreme visual-token reduction through 
 
 ![LT-OPD framework with a low-token student, a frozen full-token teacher, and a token-budget curriculum](featured.png)
 
-**ICLR 2027**
+**ICLR 2027 · Accepted.**
 
 [Read the paper](https://arxiv.org/abs/2609.32353) · [Download PDF](https://arxiv.org/pdf/2609.32353) · [Code](https://github.com/Yrxxxxxxxx1007/LT-OPD)

@@ -12,6 +12,7 @@ main:
       - name: Yulun Zhang
     venue: ICLR 2027
     conference: International Conference on Learning Representations
+    status: Accepted
     year: 2027
     summary: Recovering multimodal capabilities under extreme visual-token reduction through on-policy self-distillation and a progressive token-budget curriculum.
     page: https://arxiv.org/abs/2609.32353
